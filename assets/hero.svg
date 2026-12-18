@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="324" viewBox="0 0 1200 324" role="img" aria-labelledby="title desc">
+  <title id="title">Ahmed Gammal · Java Backend Developer</title>
+  <desc id="desc">Packets travel along circuit paths to a three-layer server stack.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0.5"><stop stop-color="#091321"/><stop offset="1" stop-color="#0a1b30"/></linearGradient>
+    <radialGradient id="aura"><stop stop-color="#195d80" stop-opacity=".57"/><stop offset="1" stop-color="#12223c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="plate" x1="0" y1="1" x2=".8" y2="0"><stop stop-color="#0f435e"/><stop offset="1" stop-color="#132644"/></linearGradient>
+    <linearGradient id="rim"><stop stop-color="#3ad9d3"/><stop offset=".5" stop-color="#91f6ea"/><stop offset="1" stop-color="#568de9"/></linearGradient>
+    <linearGradient id="edge"><stop stop-color="#155574"/><stop offset=".495" stop-color="#163a57"/><stop offset=".52" stop-color="#10223b"/><stop offset="1" stop-color="#0e2946"/></linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.15" fill="#5784aa" opacity=".31"/></pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".6" stop-color="white"/></linearGradient>
+    <mask id="grid-fade"><rect width="1200" height="324" fill="url(#fade)"/></mask>
+    <clipPath id="bounds"><rect width="1200" height="324" rx="24"/></clipPath>
+    <g id="layer" stroke-linejoin="round">
+      <path d="M-132 0v24q0 6 8 10L-10 91q10 5 20 0l114-57q8-4 8-10V0" fill="url(#edge)" stroke="#417998" stroke-width="1.8"/>
+      <path d="M-124-8 -10-65q10-5 20 0L124-8q16 8 0 16L10 65q-10 5-20 0L-124 8q-16-8 0-16Z" fill="url(#plate)" stroke="url(#rim)" stroke-width="2.3"/>
+      <path d="M-98 32l29 14m5 3 8 4" fill="none" stroke="#9cf8ef" stroke-width="3" stroke-linecap="round"/>
+      <g fill="#64ffdf" class="led"><circle cx="94" cy="34" r="2.7"/><circle cx="105" cy="28.5" r="2.7"/><circle cx="116" cy="23" r="2.7"/></g>
+    </g>
+    <path id="a" d="M590 278h89l66-65h78"/>
+    <path id="b" d="M1208 37h-58l-89 90h-57"/>
+    <path id="c" d="M1169 284h-40l-67-67h-70"/>
+    <path id="d" d="M663 45h54l79 79h59"/>
+    <style>
+      .packet{stroke:#68f7dc;stroke-width:3;stroke-linecap:round;stroke-dasharray:19 310;animation:route 4s linear infinite}
+      .delay{animation-delay:-1.9s}
+      .led{animation:twinkle 3.5s ease-in-out infinite}
+      .caret{animation:blink 1.3s steps(1) infinite}
+      @keyframes route{to{stroke-dashoffset:-329}}
+      @keyframes twinkle{50%{opacity:.35}}
+      @keyframes blink{0%,64%{opacity:1}65%,100%{opacity:.12}}
+      @media(prefers-reduced-motion:reduce){.packet,.led,.caret{animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#bounds)">
+    <rect width="1200" height="324" fill="url(#bg)"/>
+    <ellipse cx="924" cy="162" rx="430" ry="288" fill="url(#aura)"/>
+    <rect width="1200" height="324" fill="url(#grid)" mask="url(#grid-fade)"/>
+    <g fill="none" stroke="#265470" stroke-width="2">
+      <path d="M547 305h142l66-65h60M639 197h68l32-32h70M810 84l-57-57h-40M1200 248h-62l-48-48h-70M1200 162h-127l-50 50M1031 87l77-77h79"/>
+      <use xlink:href="#a"/><use xlink:href="#b"/><use xlink:href="#c"/><use xlink:href="#d"/>
+      <use xlink:href="#a" class="packet"/><use xlink:href="#b" class="packet delay"/><use xlink:href="#c" class="packet"/><use xlink:href="#d" class="packet delay"/>
+    </g>
+    <g fill="#79e7da"><circle cx="590" cy="278" r="4"/><circle cx="639" cy="197" r="3"/><circle cx="663" cy="45" r="4"/><circle cx="1169" cy="284" r="4"/><circle cx="1142" cy="162" r="3"/></g>
+    <g transform="translate(918 106)">
+      <use xlink:href="#layer" y="86"/>
+      <use xlink:href="#layer" y="43"/>
+      <use xlink:href="#layer"/>
+      <path d="M-102 0 0-51 102 0 0 51Z" fill="#11334d" stroke="#5493b0" stroke-width="1.3"/>
+      <g fill="none" stroke="#adfff0" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
+        <path d="M-22-12 -48 1-22 14M22-14 48-1 22 12M9-23-9 23"/>
+      </g>
+    </g>
+    <g font-family="Segoe UI,Arial,Helvetica,sans-serif">
+      <path d="M66 61l13 11-13 11m21 0h20" stroke="#68f7dc" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="60" y="172" font-size="79" letter-spacing="-3.2" font-weight="700" fill="#f5f9ff">Ahmed Gammal</text>
+      <text x="64" y="236" font-size="41" font-weight="500" letter-spacing="-.75" fill="#71e9d7">Java Backend Developer<tspan class="caret" dx="5" fill="#7bffe3">_</tspan></text>
+    </g>
+  </g>
+</svg>
