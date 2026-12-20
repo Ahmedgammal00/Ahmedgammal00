@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="700" height="425" viewBox="0 0 700 425" role="img" aria-labelledby="title description">
+ <title id="title">Friend Finder</title>
+ <desc id="description">A friendship is accepted and the two users exchange messages. Illustration.</desc>
+ <defs>
+  <linearGradient id="surface" x2="1" y2=".75"><stop stop-color="#f4fbfd"/><stop offset="1" stop-color="#e4f0ff"/></linearGradient>
+  <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="1.05" fill="#cddfee"/></pattern>
+  <linearGradient id="sky" y2="1" x2="1"><stop stop-color="#268ae5"/><stop offset="1" stop-color="#1163ce"/></linearGradient>
+ </defs>
+ <rect width="700" height="425" fill="url(#surface)"/>
+ <rect width="700" height="425" fill="url(#dots)"/>
+ <g font-family="Arial, 'Liberation Sans', sans-serif" fill="#153965">
+  <g transform="translate(350,63)">
+   <path d="M-157 0h314" stroke="#90aec9" stroke-width="2" stroke-dasharray="4 7"/>
+   <rect x="-129" y="-23" width="258" height="46" rx="23" fill="#fbfdff" stroke="#c2d5e6"/>
+   <circle cx="-99" r="12" fill="#147857"/><path d="m-105 0 4 4 8-8" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+   <text x="-77" y="7" font-size="20" font-weight="bold">Friendship accepted</text>
+  </g>
+  <g transform="translate(105,169)">
+   <circle r="35" fill="#16417c"/><text y="10" text-anchor="middle" font-size="30" font-weight="bold" fill="#fff">A</text>
+   <path d="M68 -35h315a25 25 0 0 1 25 25v23a25 25 0 0 1-25 25H48l9-13A23 23 0 0 1 48 6V-12A22 22 0 0 1 68 -35Z" fill="#fff" stroke="#cbdef0"/>
+   <text x="80" y="10" font-size="29" font-weight="500">Coffee after work?</text>
+   <text x="80" y="70" fill="#446387" font-size="18">Delivered</text>
+  </g>
+  <g transform="translate(595,293)">
+   <circle r="35" fill="#beeefe"/><text y="10" text-anchor="middle" font-size="30" font-weight="bold">M</text>
+   <path d="M-328 -35h254a25 25 0 0 1 25 25v18q0 9-8 17l10 13h-281a25 25 0 0 1-25-25V-10A25 25 0 0 1-328-35Z" fill="url(#sky)"/>
+   <text x="-319" y="11" fill="#fff" font-size="29" font-weight="500">See you at six!</text>
+   <g fill="none" stroke="#d1f2ff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round"><path d="m-118 3 7 7 13-16m-9 10 6 6 13-16"/></g>
+   <text x="-75" y="71" text-anchor="end" fill="#446387" font-size="18">Read</text>
+  </g>
+ </g>
+</svg>

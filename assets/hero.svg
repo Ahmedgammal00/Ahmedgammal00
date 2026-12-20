@@ -1,60 +1,78 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="324" viewBox="0 0 1200 324" role="img" aria-labelledby="title desc">
-  <title id="title">Ahmed Gammal · Java Backend Developer</title>
-  <desc id="desc">Packets travel along circuit paths to a three-layer server stack.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="310" viewBox="0 0 1200 310" role="img" aria-labelledby="title description">
+  <title id="title">Ahmed Gammal, Java Backend Developer</title>
+  <desc id="description">A demonstration of the menu endpoint on the Yummy API. A GET request returns HTTP 200 with six meals in the sample database.</desc>
   <defs>
-    <linearGradient id="bg" x2="1" y2="0.5"><stop stop-color="#091321"/><stop offset="1" stop-color="#0a1b30"/></linearGradient>
-    <radialGradient id="aura"><stop stop-color="#195d80" stop-opacity=".57"/><stop offset="1" stop-color="#12223c" stop-opacity="0"/></radialGradient>
-    <linearGradient id="plate" x1="0" y1="1" x2=".8" y2="0"><stop stop-color="#0f435e"/><stop offset="1" stop-color="#132644"/></linearGradient>
-    <linearGradient id="rim"><stop stop-color="#3ad9d3"/><stop offset=".5" stop-color="#91f6ea"/><stop offset="1" stop-color="#568de9"/></linearGradient>
-    <linearGradient id="edge"><stop stop-color="#155574"/><stop offset=".495" stop-color="#163a57"/><stop offset=".52" stop-color="#10223b"/><stop offset="1" stop-color="#0e2946"/></linearGradient>
-    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1.15" fill="#5784aa" opacity=".31"/></pattern>
-    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".6" stop-color="white"/></linearGradient>
-    <mask id="grid-fade"><rect width="1200" height="324" fill="url(#fade)"/></mask>
-    <clipPath id="bounds"><rect width="1200" height="324" rx="24"/></clipPath>
-    <g id="layer" stroke-linejoin="round">
-      <path d="M-132 0v24q0 6 8 10L-10 91q10 5 20 0l114-57q8-4 8-10V0" fill="url(#edge)" stroke="#417998" stroke-width="1.8"/>
-      <path d="M-124-8 -10-65q10-5 20 0L124-8q16 8 0 16L10 65q-10 5-20 0L-124 8q-16-8 0-16Z" fill="url(#plate)" stroke="url(#rim)" stroke-width="2.3"/>
-      <path d="M-98 32l29 14m5 3 8 4" fill="none" stroke="#9cf8ef" stroke-width="3" stroke-linecap="round"/>
-      <g fill="#64ffdf" class="led"><circle cx="94" cy="34" r="2.7"/><circle cx="105" cy="28.5" r="2.7"/><circle cx="116" cy="23" r="2.7"/></g>
-    </g>
-    <path id="a" d="M590 278h89l66-65h78"/>
-    <path id="b" d="M1208 37h-58l-89 90h-57"/>
-    <path id="c" d="M1169 284h-40l-67-67h-70"/>
-    <path id="d" d="M663 45h54l79 79h59"/>
+    <radialGradient id="light" cx="75%" cy="100%" r="72%">
+      <stop stop-color="#1a301e"/><stop offset=".84" stop-color="#0d1216"/><stop offset="1" stop-color="#0c1015"/>
+    </radialGradient>
+    <linearGradient id="screen" x2=".25" y2="1">
+      <stop stop-color="#161e23"/><stop offset="1" stop-color="#0b1015"/>
+    </linearGradient>
+    <clipPath id="bounds"><rect width="1200" height="310" rx="24"/></clipPath>
+    <path id="wire" d="M485 229h62q12 0 18-10l47-78q6-10 18-10h63"/>
     <style>
-      .packet{stroke:#68f7dc;stroke-width:3;stroke-linecap:round;stroke-dasharray:19 310;animation:route 4s linear infinite}
-      .delay{animation-delay:-1.9s}
-      .led{animation:twinkle 3.5s ease-in-out infinite}
-      .caret{animation:blink 1.3s steps(1) infinite}
-      @keyframes route{to{stroke-dashoffset:-329}}
-      @keyframes twinkle{50%{opacity:.35}}
-      @keyframes blink{0%,64%{opacity:1}65%,100%{opacity:.12}}
-      @media(prefers-reduced-motion:reduce){.packet,.led,.caret{animation:none}}
+      .label{font: 600 17px 'Liberation Mono',Consolas,monospace;letter-spacing:2.5px}
+      .code{font: 23px 'Liberation Mono',Consolas,monospace}
+      .cursor{animation:blink 1.2s steps(2,end) infinite}
+      .packet{stroke-dasharray:28 250;animation:travel 5s ease-in-out infinite}
+      .response{animation:reveal 5s ease-in-out infinite}
+      @keyframes blink{50%{opacity:.18}}
+      @keyframes travel{0%{stroke-dashoffset:30;opacity:0}12%{opacity:1}45%,100%{stroke-dashoffset:-249;opacity:0}}
+      @keyframes reveal{0%,18%{opacity:.52;transform:translateY(4px)}42%,90%{opacity:1;transform:translateY(0)}100%{opacity:.52;transform:translateY(4px)}}
+      @media (prefers-reduced-motion:reduce){.cursor,.packet,.response{animation:none}}
     </style>
   </defs>
   <g clip-path="url(#bounds)">
-    <rect width="1200" height="324" fill="url(#bg)"/>
-    <ellipse cx="924" cy="162" rx="430" ry="288" fill="url(#aura)"/>
-    <rect width="1200" height="324" fill="url(#grid)" mask="url(#grid-fade)"/>
-    <g fill="none" stroke="#265470" stroke-width="2">
-      <path d="M547 305h142l66-65h60M639 197h68l32-32h70M810 84l-57-57h-40M1200 248h-62l-48-48h-70M1200 162h-127l-50 50M1031 87l77-77h79"/>
-      <use xlink:href="#a"/><use xlink:href="#b"/><use xlink:href="#c"/><use xlink:href="#d"/>
-      <use xlink:href="#a" class="packet"/><use xlink:href="#b" class="packet delay"/><use xlink:href="#c" class="packet"/><use xlink:href="#d" class="packet delay"/>
+    <rect width="1200" height="310" fill="url(#light)"/>
+    <g fill="none" stroke="#9fdb78" stroke-width="1">
+    <path d="M455 314 Q708 195 535 -6" stroke-opacity="0.05"/>
+    <path d="M477 314 Q723 195 558 -6" stroke-opacity="0.07"/>
+    <path d="M499 314 Q738 195 581 -6" stroke-opacity="0.09"/>
+    <path d="M521 314 Q753 195 604 -6" stroke-opacity="0.11"/>
+    <path d="M543 314 Q768 195 627 -6" stroke-opacity="0.13"/>
+    <path d="M565 314 Q783 195 650 -6" stroke-opacity="0.14"/>
+    <path d="M587 314 Q798 195 673 -6" stroke-opacity="0.16"/>
+    <path d="M609 314 Q813 195 696 -6" stroke-opacity="0.17"/>
+    <path d="M631 314 Q828 195 719 -6" stroke-opacity="0.18"/>
+    <path d="M653 314 Q843 195 742 -6" stroke-opacity="0.18"/>
+    <path d="M675 314 Q858 195 765 -6" stroke-opacity="0.19"/>
+    <path d="M697 314 Q873 195 788 -6" stroke-opacity="0.19"/>
+    <path d="M719 314 Q888 195 811 -6" stroke-opacity="0.19"/>
+    <path d="M741 314 Q903 195 834 -6" stroke-opacity="0.18"/>
+    <path d="M763 314 Q918 195 857 -6" stroke-opacity="0.18"/>
+    <path d="M785 314 Q933 195 880 -6" stroke-opacity="0.17"/>
+    <path d="M807 314 Q948 195 903 -6" stroke-opacity="0.16"/>
+    <path d="M829 314 Q963 195 926 -6" stroke-opacity="0.14"/>
+    <path d="M851 314 Q978 195 949 -6" stroke-opacity="0.13"/>
+    <path d="M873 314 Q993 195 972 -6" stroke-opacity="0.11"/>
+    <path d="M895 314 Q1008 195 995 -6" stroke-opacity="0.09"/>
+    <path d="M917 314 Q1023 195 1018 -6" stroke-opacity="0.07"/>
     </g>
-    <g fill="#79e7da"><circle cx="590" cy="278" r="4"/><circle cx="639" cy="197" r="3"/><circle cx="663" cy="45" r="4"/><circle cx="1169" cy="284" r="4"/><circle cx="1142" cy="162" r="3"/></g>
-    <g transform="translate(918 106)">
-      <use xlink:href="#layer" y="86"/>
-      <use xlink:href="#layer" y="43"/>
-      <use xlink:href="#layer"/>
-      <path d="M-102 0 0-51 102 0 0 51Z" fill="#11334d" stroke="#5493b0" stroke-width="1.3"/>
-      <g fill="none" stroke="#adfff0" stroke-linecap="round" stroke-linejoin="round" stroke-width="6">
-        <path d="M-22-12 -48 1-22 14M22-14 48-1 22 12M9-23-9 23"/>
+    <g fill="none" stroke-linecap="round" stroke-width="2">
+      <use href="#wire" stroke="#415239"/>
+      <use href="#wire" stroke="#c0f94e" stroke-width="4" class="packet"/>
+    </g>
+    <circle cx="485" cy="229" r="5" fill="#a6cf7a"/>
+    <g transform="translate(56,0)">
+      <path d="m1 62 12 10-12 10" fill="none" stroke="#c0f94e" stroke-width="4" stroke-linecap="round"/>
+      <path d="M20 82h13" stroke="#c0f94e" stroke-width="4" class="cursor"/>
+      <text class="label" x="48" y="78" fill="#afbab7">ENGINEERING PORTFOLIO</text>
+      <text x="-3" y="169" font-family="Arial, 'Liberation Sans', sans-serif" font-size="71" font-weight="700" letter-spacing="-3.6" fill="#f9fbfc">Ahmed Gammal<tspan fill="#c0f94e">.</tspan></text>
+      <text x="0" y="239" font-family="'Liberation Mono',Consolas,monospace" font-size="32" letter-spacing="-.9" fill="#c0f94e">Java Backend Developer</text>
+    </g>
+    <g transform="translate(670,38)">
+      <rect width="480" height="234" rx="17" fill="url(#screen)" stroke="#44564e" stroke-width="1.5"/>
+      <path d="M1 57h478" stroke="#323d42"/>
+      <g fill="#616e73"><circle cx="30" cy="29" r="5"/><circle cx="48" cy="29" r="5"/><circle cx="66" cy="29" r="5"/></g>
+      <text x="452" y="36" text-anchor="end" class="label" fill="#c1c9c9">YUMMY / API DEMO</text>
+      <g class="code">
+        <text x="28" y="103" fill="#f7f8fd"><tspan font-weight="bold" fill="#c0f94e">GET</tspan><tspan dx="20">/api/v1/meals</tspan></text>
+        <g class="response">
+          <rect x="26" y="126" width="110" height="38" rx="8" fill="#20361f"/>
+          <text x="39" y="152" font-weight="700" fill="#c0f94e">200 OK</text>
+          <text x="28" y="203" fill="#b7cbd9">data.totalElements<tspan fill="#788e9b"> = </tspan><tspan fill="#c0f94e">6</tspan></text>
+        </g>
       </g>
-    </g>
-    <g font-family="Segoe UI,Arial,Helvetica,sans-serif">
-      <path d="M66 61l13 11-13 11m21 0h20" stroke="#68f7dc" stroke-width="5.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-      <text x="60" y="172" font-size="79" letter-spacing="-3.2" font-weight="700" fill="#f5f9ff">Ahmed Gammal</text>
-      <text x="64" y="236" font-size="41" font-weight="500" letter-spacing="-.75" fill="#71e9d7">Java Backend Developer<tspan class="caret" dx="5" fill="#7bffe3">_</tspan></text>
     </g>
   </g>
 </svg>
